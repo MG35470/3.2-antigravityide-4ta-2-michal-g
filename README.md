@@ -38,3 +38,23 @@ Wynik: plik zachował dotychczasowy format; kontrola pięciu zapisów sprawdza k
 ## Runda 4 — wynik
 
 Zapisano te same dwa wpisy. Trzy różne przykłady nie zmieniły już kształtu pliku, ale ujawniły w testowej próbie pięciu zapisów, czy aplikacja zachowuje tytuły z myślnikami, polskie znaki i wielolinijkową treść.
+
+## Runda 5 — prośba poprawiona przez model
+
+Meta-prompt: „To jest moja prośba do agenta kodującego. Nie wykonuj jej. Wypisz, czego w niej brakuje, żeby wynik był jednoznaczny, i zaproponuj poprawioną wersję.”
+
+Poprawiona prośba została uruchomiona w świeżym wątku. Wymaga jednego `notatki.md` w folderze projektu, dokładnego nagłówka z datą i tytułem, niezmienionej treści wielolinijkowej, jednej pustej linii między wpisami, najnowszego wpisu na górze, UTF-8, wczytania listy przy starcie, pięciu zachowanych zapisów i braku dodatkowych bibliotek.
+
+Wynik: świeży wątek nie zmienił kodu, bo runda 4 już spełniała te warunki. Plik po rundzie 5 ma ten sam format; uruchomienie i zapis potwierdziłem lokalnie.
+
+## Powtórka rundy 1
+
+Pliki w `runda-1.md` i `runda-1-powtorka.md` mają identyczne treści; zmieniły się tylko znaczniki czasu w nazwach. Ten rozrzut wynika z zegara, nie ze zmiany prośby.
+
+Między rundami 1–4 część różnicy mogła wynikać z niedeterministyczności modelu, bo każdą prośbę uruchomiono tylko raz; sama powtórka nie pozwala oddzielić jej wpływu od doprecyzowania formatu.
+
+## Rada producenta modelu
+
+OpenAI zaleca dodawać reprezentatywne przykłady, testy i ewaluacje przed zmianą promptów. Źródło: [OpenAI Prompt Engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), odczytano 2026-12-13.
+
+Zastosowałem tę radę, dodając próbę pięciu zapisów, która sprawdza kolejność, komplet wpisów, wielolinijkową treść i polskie znaki.
