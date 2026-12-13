@@ -28,3 +28,13 @@ minutnik z historią sesji
 ```
 
 Wynik: kształt pliku jest taki sam jak w rundzie 2; przykład doprecyzował format, nie wymagał zmiany kodu.
+
+## Runda 4 — trzy różne przykłady
+
+Prośba pokazywała wpis jednolinijkowy, wielolinijkowy oraz tytuł z polskimi znakami i myślnikiem, a następnie wymagała zachowania tego samego formatu przy zapisie dwóch notatek.
+
+Wynik: plik zachował dotychczasowy format; kontrola pięciu zapisów sprawdza kolejność, komplet wpisów i polskie znaki.
+
+## Runda 4 — wynik
+
+Zapisano te same dwa wpisy. Trzy różne przykłady nie zmieniły już kształtu pliku, ale ujawniły w testowej próbie pięciu zapisów, czy aplikacja zachowuje tytuły z myślnikami, polskie znaki i wielolinijkową treść.
