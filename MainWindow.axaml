@@ -4,6 +4,12 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="notatnik.MainWindow"
-        Title="notatnik">
-    Welcome to Avalonia!
+        Title="Notatnik" Width="560" Height="620">
+    <StackPanel Margin="24" Spacing="12">
+        <TextBlock Text="Notatnik" FontSize="26" FontWeight="Bold" />
+        <TextBox Name="TitleInput" PlaceholderText="Tytuł" />
+        <TextBox Name="BodyInput" PlaceholderText="Treść" AcceptsReturn="True" TextWrapping="Wrap" MinHeight="140" />
+        <Button Content="Zapisz" Click="SaveNote_Click" HorizontalAlignment="Left" />
+        <ListBox Name="NotesList" />
+    </StackPanel>
 </Window>
