@@ -3,6 +3,7 @@ using notatnik;
 var useFiveNotes = args.Contains("--five", StringComparer.Ordinal);
 var rootDirectory = args.FirstOrDefault(argument => argument != "--five")
     ?? Path.Combine(Path.GetTempPath(), $"notatnik-capture-{Guid.NewGuid():N}");
+Directory.CreateDirectory(rootDirectory);
 
 var notes = useFiveNotes
     ? new[]
