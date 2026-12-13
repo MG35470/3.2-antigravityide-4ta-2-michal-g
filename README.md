@@ -58,3 +58,9 @@ Między rundami 1–4 część różnicy mogła wynikać z niedeterministycznoś
 OpenAI zaleca dodawać reprezentatywne przykłady, testy i ewaluacje przed zmianą promptów. Źródło: [OpenAI Prompt Engineering](https://developers.openai.com/api/docs/guides/prompt-engineering), odczytano 2026-12-13.
 
 Zastosowałem tę radę, dodając próbę pięciu zapisów, która sprawdza kolejność, komplet wpisów, wielolinijkową treść i polskie znaki.
+
+## Własną ręką — obsługa błędu
+
+Czas pracy agenta: 4 minuty. Najtrudniejsze było ograniczenie obsługi do błędów dostępu i I/O oraz znalezienie folderu projektu także przy uruchomieniu pliku wykonywalnego poza `dotnet run`.
+
+Przy pliku tylko do odczytu okno pozostało otwarte i pokazało błąd dostępu. Po zdjęciu atrybutu kolejny zapis zakończył się komunikatem „Zapisano”.

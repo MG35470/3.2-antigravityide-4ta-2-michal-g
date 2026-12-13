@@ -10,6 +10,7 @@
         <TextBox Name="TitleInput" PlaceholderText="Tytuł" />
         <TextBox Name="BodyInput" PlaceholderText="Treść" AcceptsReturn="True" TextWrapping="Wrap" MinHeight="140" />
         <Button Content="Zapisz" Click="SaveNote_Click" HorizontalAlignment="Left" />
+        <TextBlock Name="StatusText" TextWrapping="Wrap" />
         <ListBox Name="NotesList" />
     </StackPanel>
 </Window>
