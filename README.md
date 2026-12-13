@@ -13,3 +13,18 @@ Wynik: aplikacja zapisuje każdą notatkę do osobnego pliku tekstowego w `notat
 Prośba: zapisz oba wpisy w jednym `notatki.md`, w formacie nagłówka z datą i tytułem, z pustą linią między wpisami, najnowszym wpisem na górze i polskimi znakami.
 
 Wynik: jeden plik, najnowsza notatka pierwsza; polskie znaki są zachowane.
+
+## Runda 3 — jeden przykład
+
+Prośba zawierała jeden kompletny przykład:
+
+```text
+## 2026-09-08 14:32 — Zakupy
+mleko
+chleb
+
+## 2026-09-07 09:15 — Pomysł na projekt
+minutnik z historią sesji
+```
+
+Wynik: kształt pliku jest taki sam jak w rundzie 2; przykład doprecyzował format, nie wymagał zmiany kodu.
